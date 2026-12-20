@@ -25,6 +25,41 @@
     };
   }
 
+  // Current citation counts from OpenAlex. Cached for a day; the built-in values stay if it fails.
+  const pubs = [...document.querySelectorAll('.pub[data-doi]')];
+  const showCounts = ({ counts, time }) => {
+    for (const p of pubs) {
+      const n = counts[p.dataset.doi], a = p.querySelector('.cites');
+      if (!Number.isInteger(n)) continue;
+      a.innerHTML = `<b>${n}</b> citation${n === 1 ? '' : 's'}`;
+      a.hidden = n === 0;
+    }
+    const total = document.getElementById('total');
+    if (!total || !pubs.every(p => Number.isInteger(counts[p.dataset.doi]))) return;
+    const all = pubs.map(p => counts[p.dataset.doi]).sort((a, b) => b - a);
+    total.textContent = all.reduce((a, b) => a + b, 0);
+    document.getElementById('hindex').textContent = all.filter((n, i) => n > i).length;
+    document.getElementById('asof').textContent = new Date(time).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  };
+  if (pubs.length) (async () => {
+    const dois = pubs.map(p => p.dataset.doi);
+    let saved = null;
+    try { saved = JSON.parse(localStorage.getItem('citations')); } catch (e) {}
+    if (saved && saved.counts && Date.now() - saved.time < 864e5 && dois.every(d => d in saved.counts)) return showCounts(saved);
+    try {
+      const r = await fetch(`https://api.openalex.org/works?filter=doi:${dois.map(encodeURIComponent).join('|')}&select=doi,cited_by_count&per-page=100`);
+      if (!r.ok) return;
+      const counts = {};
+      for (const w of (await r.json()).results) {
+        const d = w.doi.replace('https://doi.org/', '').toLowerCase();
+        counts[d] = Math.max(counts[d] || 0, w.cited_by_count);
+      }
+      const fresh = { counts, time: Date.now() };
+      showCounts(fresh);
+      try { localStorage.setItem('citations', JSON.stringify(fresh)); } catch (e) {}
+    } catch (e) {}
+  })();
+
   // RMSF chart. Array index 0 is PDB residue 91.
   const box = document.getElementById('rmsf');
   if (box) {

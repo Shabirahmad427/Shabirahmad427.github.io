@@ -1,0 +1,10 @@
+# Journal Impact Factor and quartile from Clarivate Journal Citation Reports (JCR).
+# JCR has no free feed: update this file once a year, after the June release.
+jcr_year: 2025
+journals:
+  Carbohydrate Research: {jif: "3.4", quartile: Q1, category: "Chemistry, Organic"}
+  Bioengineering: {jif: "4.4", quartile: Q2, category: "Engineering, Biomedical"}
+  Memórias do Instituto Oswaldo Cruz: {jif: "1.9"}  # 2025 quartile not confirmed
+  Pharmacological Reports: {jif: "4.5", quartile: Q2, category: "Pharmacology & Pharmacy"}
+  Vaccines: {jif: "3.5", quartile: Q2, category: "Medicine, Research & Experimental"}
+  Veterinary Sciences: {jif: "2.7", quartile: Q1, category: "Veterinary Sciences"}

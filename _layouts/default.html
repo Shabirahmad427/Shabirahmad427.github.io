@@ -33,6 +33,6 @@
   <p class="links">{% include profiles.html %}</p>
   <p class="small">Updated {{ site.time | date: "%-d %B %Y" }}. Built with Jekyll.</p>
 </footer>
-<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>

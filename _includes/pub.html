@@ -1,9 +1,10 @@
-<article class="pub" data-topic="{{ p.topic }}" data-first="{% assign a0 = p.authors | slice: 0, 5 %}{% if a0 == 'Ahmad' %}yes{% endif %}">
+{% assign j = site.data.journals.journals[p.venue] %}{% assign c = site.data.citations.counts[p.doi] | default: 0 %}<article class="pub" data-doi="{{ p.doi | downcase }}" data-topic="{{ p.topic }}" data-first="{% assign a0 = p.authors | slice: 0, 5 %}{% if a0 == 'Ahmad' %}yes{% endif %}">
   <p class="yr">{{ p.year }}</p>
   <div>
     <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
     <p class="au">{{ p.authors | replace: "; ", ", " | replace: "Ahmad, S.", "<strong>Ahmad, S.</strong>" }}</p>
     <p><i>{{ p.venue }}</i> {{ p.volume }}{% if p.issue %}({{ p.issue }}){% endif %}, {{ p.pages }}</p>
+    <p class="metrics"><a class="cites" href="https://openalex.org/works?filter=doi:{{ p.doi | url_encode }}"{% if c == 0 %} hidden{% endif %}><b>{{ c }}</b> citation{% if c != 1 %}s{% endif %}</a>{% if j %}<span>Impact factor <b>{{ j.jif }}</b></span>{% if j.quartile %}<span><b>{{ j.quartile }}</b> in {{ j.category }}</span>{% endif %}{% endif %}</p>
     <p class="acts"><a href="https://doi.org/{{ p.doi }}">Read paper</a>{% if p.code %} <a href="{{ p.code }}">Data and scripts</a>{% endif %} <button type="button" class="bib">Copy BibTeX</button></p>
     <pre class="bibtex" hidden>@article{{ "{" }}{{ p.bibkey }},
   title   = {{ "{" }}{{ p.title | strip_html }}},

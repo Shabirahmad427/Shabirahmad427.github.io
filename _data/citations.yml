@@ -1,0 +1,9 @@
+# Starting values from OpenAlex. The page replaces them with current counts when it loads.
+date: 20 December 2026
+counts:
+  10.1016/j.carres.2026.110190: 0
+  10.3390/bioengineering11050505: 20
+  10.1590/0074-02760230040: 4
+  10.1007/s43440-023-00451-x: 11
+  10.3390/vaccines10010008: 13
+  10.3390/vetsci7030129: 17

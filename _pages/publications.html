@@ -5,6 +5,8 @@ permalink: /publications/
 description: "Peer-reviewed publications by Shabir Ahmad."
 ---
 <div class="band page"><h1>Publications</h1>
-<p class="lede">{{ site.publications | size }} peer-reviewed articles. Citation counts are on <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>.</p>
+{% assign total = 0 %}{% assign h = 0 %}{% assign cs = "" | split: "" %}{% for p in site.publications %}{% assign c = site.data.citations.counts[p.doi] | default: 0 %}{% assign total = total | plus: c %}{% assign cs = cs | push: c %}{% endfor %}{% assign cs = cs | sort | reverse %}{% for c in cs %}{% if c >= forloop.index %}{% assign h = forloop.index %}{% endif %}{% endfor %}
+<dl class="stats"><div><dt>Articles</dt><dd>{{ site.publications | size }}</dd></div><div><dt>Citations</dt><dd id="total">{{ total }}</dd></div><div><dt>h-index</dt><dd id="hindex">{{ h }}</dd></div></dl>
+<p class="note">Citations from OpenAlex, <span id="asof">{{ site.data.citations.date }}</span>. <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> usually counts more. Impact factors and quartiles are the {{ site.data.journals.jcr_year }} values from Journal Citation Reports, not those of the publication year.</p>
 <div class="filters" role="group" aria-label="Filter publications" hidden><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="first" aria-pressed="false">First author</button><button type="button" data-f="Enzyme simulation" aria-pressed="false">Enzyme simulation</button><button type="button" data-f="Structural bioinformatics" aria-pressed="false">Structural bioinformatics</button></div>
 {% assign pubs = site.publications | sort: "date" | reverse %}{% for p in pubs %}{% include pub.html %}{% endfor %}</div>

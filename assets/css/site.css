@@ -28,6 +28,8 @@ figcaption,.chart details{font-size:14.5px;color:#b9ccc7;margin-top:8px}summary{
 .bib,.filters button{font:inherit;color:var(--link);background:none;border:0;padding:0;min-height:32px;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.filters button{border:1px solid var(--rule);border-radius:99px;min-height:44px;padding:0 18px;text-decoration:none;color:var(--ink)}.filters [aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
 .bibtex{overflow-x:auto;background:var(--tint);padding:12px;font-size:13px;border-radius:6px}
+.metrics{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:15.5px;color:var(--mute);max-width:none}.metrics b{font-weight:600;color:var(--ink)}.metrics .cites{color:inherit}
+.stats{display:flex;flex-wrap:wrap;gap:16px 56px;margin:22px 0 14px}.stats div{display:flex;flex-direction:column-reverse}.stats dt{font-weight:400;color:var(--mute)}.stats dd{font:400 36px/1.15 var(--head);color:var(--link);margin:0}.note{font-size:15px;color:var(--mute)}
 .topic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:10px 40px;border-top:1px solid var(--rule);padding:28px 0 40px}.page>.lede{margin-bottom:36px}.page>h1+.topic{margin-top:32px}.topic>div>:first-child,.topic article>:first-child{margin-top:0}
 .topic article+article{margin-top:26px}.topic article p{margin:.2em 0}.when{font-size:15px;color:var(--link);font-weight:600}.topic ul:not(.talks){padding-left:20px;margin:.5em 0}.topic li{margin:.35em 0;max-width:72ch}
 .refs{margin:0;padding-left:24px}.refs li{margin:0 0 .8em}dl{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 16px;margin:0}dt{font-weight:600}dd{margin:0}
