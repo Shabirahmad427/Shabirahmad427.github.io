@@ -5,7 +5,7 @@
     <p class="au">{% include authors.html list=p.authors %}</p>
     <p><i>{{ p.venue }}</i> {{ p.volume }}{% if p.issue %}({{ p.issue }}){% endif %}, {{ p.pages }}</p>
     <p class="metrics"><a class="cites" href="https://openalex.org/works?filter=doi:{{ p.doi | url_encode }}"{% if c == 0 %} hidden{% endif %}><b>{{ c }}</b> citation{% if c != 1 %}s{% endif %}</a>{% if j %}<span>Impact factor <b>{{ j.jif }}</b></span>{% if j.quartile %}<span><b>{{ j.quartile }}</b> in {{ j.category }}</span>{% endif %}{% endif %}</p>
-    <p class="acts"><a href="https://doi.org/{{ p.doi }}">Read paper</a>{% if p.code %} <a href="{{ p.code }}">Data and scripts</a>{% endif %} <button type="button" class="bib">Copy BibTeX</button></p>
+    <p class="acts"><a href="https://doi.org/{{ p.doi }}">Full text (DOI)</a>{% if p.code %} <a href="{{ p.code }}">Data and analysis scripts</a>{% endif %} <button type="button" class="bib">Copy BibTeX</button></p>
     <pre class="bibtex" hidden>@article{{ "{" }}{{ p.bibkey }},
   title   = {{ "{" }}{{ p.title | strip_html }}},
   author  = {{ "{" }}{{ p.authors | replace: "; ", " and " }}},

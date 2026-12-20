@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% assign ptitle = page.title | strip_html %}{% assign pdesc = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | escape %}
-<title>{% if page.url == "/" %}Shabir Ahmad, enzyme simulation{% else %}{{ ptitle }} - {{ site.title }}{% endif %}</title>
+<title>{% if page.url == "/" %}Shabir Ahmad - Computational enzymology{% else %}{{ ptitle }} - {{ site.title }}{% endif %}</title>
 <meta name="description" content="{{ pdesc }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <meta property="og:site_name" content="{{ site.title }}">
@@ -31,7 +31,7 @@
 <footer class="foot band">
   <p><strong>Shabir Ahmad</strong><br>Institute of Chemistry, University of Campinas, Brazil</p>
   <p class="links">{% include profiles.html %}</p>
-  <p class="small">Updated {{ site.time | date: "%-d %B %Y" }}. Built with Jekyll.</p>
+  <p class="small">Last updated: {{ site.time | date: "%-d %B %Y" }}</p>
 </footer>
 <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
 </body>

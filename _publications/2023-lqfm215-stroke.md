@@ -12,6 +12,6 @@ issue: "2"
 pages: "276–292"
 doi: "10.1007/s43440-023-00451-x"
 topic: "Structural bioinformatics"
-excerpt: "Computational and structural analysis for a medicinal chemistry study of the proline transporter inhibitor LQFM215."
+excerpt: "Evaluation of the L-proline transporter inhibitor LQFM215 in ischaemic stroke, including computational and structural analysis."
 bibkey: "ahmadlqfm215_stroke_2023"
 ---

@@ -1,14 +1,14 @@
-- {year: 2025, kind: Talk, event: "5th International Conference on Biological Research & Applied Science (IBRAS)", place: "Karachi, Pakistan"}
-- {year: 2025, kind: Poster, event: "XXIII Brazilian Symposium on Theoretical Chemistry (SBQT)", place: "Bento Gonçalves, Brazil"}
-- {year: 2025, kind: Poster, event: "Annual Meeting of the Brazilian Society of Biochemistry and Molecular Biology (SBBq)", place: "Brazil"}
-- {year: 2024, kind: Talk, event: "CCES-CEPID annual meeting, UNICAMP", place: "Campinas, Brazil", url: /talks/CCES-CEPID-2024/}
-- {year: 2024, kind: Poster, event: "II Conesul Symposium on Biomolecular Simulation", place: "Buenos Aires, Argentina", url: /talks/Conesul-2024/}
-- {year: 2024, kind: Poster, event: "XI School of Molecular Modeling of Biological Systems", place: "Petrópolis, Brazil"}
-- {year: 2024, kind: Poster, event: "Annual Meeting of the Brazilian Society of Biochemistry and Molecular Biology (SBBq)", place: "Brazil", url: /talks/SBBq-2024/}
+- {year: 2025, kind: Oral presentation, event: "5th International Conference on Biological Research & Applied Science (IBRAS)", place: "Karachi, Pakistan"}
+- {year: 2025, kind: Poster presentation, event: "XXIII Brazilian Symposium on Theoretical Chemistry (SBQT)", place: "Bento Gonçalves, Brazil"}
+- {year: 2025, kind: Poster presentation, event: "Annual Meeting of the Brazilian Society of Biochemistry and Molecular Biology (SBBq)", place: "Brazil"}
+- {year: 2024, kind: Oral presentation, event: "CCES-CEPID annual meeting, UNICAMP", place: "Campinas, Brazil", url: /talks/CCES-CEPID-2024/}
+- {year: 2024, kind: Poster presentation, event: "II Conesul Symposium on Biomolecular Simulation", place: "Buenos Aires, Argentina", url: /talks/Conesul-2024/}
+- {year: 2024, kind: Poster presentation, event: "XI School of Molecular Modeling of Biological Systems", place: "Petrópolis, Brazil"}
+- {year: 2024, kind: Poster presentation, event: "Annual Meeting of the Brazilian Society of Biochemistry and Molecular Biology (SBBq)", place: "Brazil", url: /talks/SBBq-2024/}
 - {year: 2024, kind: Invited talk, event: "Introduction to Molecular Dynamics Simulations, Jinnah Women University", place: "Karachi, Pakistan", url: /talks/JWU-2024/}
-- {year: 2023, kind: Poster, event: "XXII Brazilian Symposium on Theoretical Chemistry (SBQT)", place: "Niterói, Brazil", url: /talks/SBQT-2023/}
-- {year: 2023, kind: Poster, event: "47th Annual Meeting of the Brazilian Biophysical Society (SBBf)", place: "Campinas, Brazil", url: /talks/SBBF-2023/}
-- {year: 2023, kind: Poster, event: "I Conesul Symposium on Biomolecular Simulation", place: "Porto Alegre, Brazil"}
-- {year: 2022, kind: Poster, event: "II Workshop of Molecular Modeling on Drug Design and Discovery, UFABC", place: "Santo André, Brazil", award: Best poster award}
-- {year: 2022, kind: Talk, event: "CCES/FAPESP Annual Meeting", place: "São Paulo, Brazil"}
-- {year: 2022, kind: Poster, event: "Annual Meeting of the Brazilian Society of Biochemistry and Molecular Biology (SBBq)", place: "Águas de Lindóia, Brazil"}
+- {year: 2023, kind: Poster presentation, event: "XXII Brazilian Symposium on Theoretical Chemistry (SBQT)", place: "Niterói, Brazil", url: /talks/SBQT-2023/}
+- {year: 2023, kind: Poster presentation, event: "47th Annual Meeting of the Brazilian Biophysical Society (SBBf)", place: "Campinas, Brazil", url: /talks/SBBF-2023/}
+- {year: 2023, kind: Poster presentation, event: "I Conesul Symposium on Biomolecular Simulation", place: "Porto Alegre, Brazil"}
+- {year: 2022, kind: Poster presentation, event: "II Workshop of Molecular Modeling on Drug Design and Discovery, UFABC", place: "Santo André, Brazil", award: Best Poster Award}
+- {year: 2022, kind: Oral presentation, event: "CCES/FAPESP Annual Meeting", place: "São Paulo, Brazil"}
+- {year: 2022, kind: Poster presentation, event: "Annual Meeting of the Brazilian Society of Biochemistry and Molecular Biology (SBBq)", place: "Águas de Lindóia, Brazil"}

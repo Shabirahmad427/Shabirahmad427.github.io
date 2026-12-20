@@ -12,6 +12,6 @@ issue: "5"
 pages: "505"
 doi: "10.3390/bioengineering11050505"
 topic: "Structural bioinformatics"
-excerpt: "Drug target prioritisation and a chimeric vaccine design for Bartonella henselae."
+excerpt: "Prioritisation of drug targets and design of a chimeric vaccine candidate against Bartonella henselae."
 bibkey: "ahmadbartonella_henselae_2024"
 ---

@@ -11,7 +11,7 @@ volume: "572"
 pages: "110190"
 doi: "10.1016/j.carres.2026.110190"
 topic: "Enzyme simulation"
-excerpt: "Molecular dynamics of the GH6 cellobiohydrolase HiCel6A and two catalytically impaired mutants, relating loop motion and active-site water to the loss of activity."
+excerpt: "A molecular dynamics investigation of the GH6 cellobiohydrolase HiCel6A and two catalytically impaired mutants, relating loop dynamics and active-site hydration to the loss of catalytic activity."
 code: "https://github.com/Shabirahmad427/HiCel6A"
 bibkey: "ahmadhicel6a_2026"
 ---

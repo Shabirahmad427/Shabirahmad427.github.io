@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Talks and posters"
+title: "Conference presentations"
 permalink: /talks/
-description: "Conference talks and posters by Shabir Ahmad."
+description: "Oral and poster presentations by Shabir Ahmad at scientific conferences."
 ---
-<div class="band page"><h1>Talks and posters</h1>
+<div class="band page"><h1>Conference presentations</h1>
 {% assign years = site.data.talks | group_by: "year" %}{% for y in years %}<section class="topic"><h2>{{ y.name }}</h2><ul class="talks">{% for t in y.items %}<li><span class="kind">{{ t.kind }}</span><span>{% if t.url %}<a href="{{ t.url }}">{{ t.event }}</a>{% else %}{{ t.event }}{% endif %}<br><small>{{ t.place }}{% if t.award %}. <strong>{{ t.award }}</strong>{% endif %}</small></span></li>{% endfor %}</ul></section>{% endfor %}</div>

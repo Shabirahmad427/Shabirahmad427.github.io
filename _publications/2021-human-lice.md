@@ -12,6 +12,6 @@ issue: "1"
 pages: "8"
 doi: "10.3390/vaccines10010008"
 topic: "Structural bioinformatics"
-excerpt: "Subtractive proteomics across human lice, Acari and the pathogens they carry."
+excerpt: "Subtractive proteomics analysis of human lice, Acari and their associated pathogens for the identification of drug targets and vaccine candidates."
 bibkey: "ahmadhuman_lice_2021"
 ---

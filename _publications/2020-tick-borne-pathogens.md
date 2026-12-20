@@ -12,6 +12,6 @@ issue: "3"
 pages: "129"
 doi: "10.3390/vetsci7030129"
 topic: "Structural bioinformatics"
-excerpt: "Drug and vaccine candidates against tick-borne pathogens from subtractive proteomics."
+excerpt: "Identification of putative drugs and vaccine candidates against tick-borne pathogens by subtractive proteomics."
 bibkey: "ahmadtick_borne_pathogens_2020"
 ---
