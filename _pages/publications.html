@@ -1,0 +1,10 @@
+---
+layout: default
+title: "Publications"
+permalink: /publications/
+description: "Peer-reviewed publications by Shabir Ahmad."
+---
+<div class="band page"><h1>Publications</h1>
+<p class="lede">{{ site.publications | size }} peer-reviewed articles. Citation counts are on <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>.</p>
+<div class="filters" role="group" aria-label="Filter publications" hidden><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="first" aria-pressed="false">First author</button><button type="button" data-f="Enzyme simulation" aria-pressed="false">Enzyme simulation</button><button type="button" data-f="Structural bioinformatics" aria-pressed="false">Structural bioinformatics</button></div>
+{% assign pubs = site.publications | sort: "date" | reverse %}{% for p in pubs %}{% include pub.html %}{% endfor %}</div>

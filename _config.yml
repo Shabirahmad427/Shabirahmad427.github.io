@@ -1,0 +1,28 @@
+title: Shabir Ahmad
+description: Shabir Ahmad, PhD researcher at UNICAMP. Molecular dynamics and QM/MM simulation of carbohydrate-active enzymes.
+url: https://shabirahmad427.github.io
+lang: en
+
+author:
+  email: shabirjan427@gmail.com
+  googlescholar: https://scholar.google.com/citations?user=71mT3GcAAAAJ&hl=en
+  orcid: https://orcid.org/0000-0002-6782-8713
+  pubmed: https://www.ncbi.nlm.nih.gov/myncbi/1f9vvppNcp-s_c/bibliography/public/
+  github: Shabirahmad427
+  linkedin: shabirahmad427
+  bluesky: shabirahmad.bsky.social
+  twitter: shabirjan427
+
+include: [_pages]
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
+
+collections:
+  publications:
+    output: true
+  talks:
+    output: true
+    permalink: /:collection/:path/
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from

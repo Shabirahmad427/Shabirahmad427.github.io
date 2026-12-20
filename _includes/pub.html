@@ -1,0 +1,19 @@
+<article class="pub" data-topic="{{ p.topic }}" data-first="{% assign a0 = p.authors | slice: 0, 5 %}{% if a0 == 'Ahmad' %}yes{% endif %}">
+  <p class="yr">{{ p.year }}</p>
+  <div>
+    <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
+    <p class="au">{{ p.authors | replace: "; ", ", " | replace: "Ahmad, S.", "<strong>Ahmad, S.</strong>" }}</p>
+    <p><i>{{ p.venue }}</i> {{ p.volume }}{% if p.issue %}({{ p.issue }}){% endif %}, {{ p.pages }}</p>
+    <p class="acts"><a href="https://doi.org/{{ p.doi }}">Read paper</a>{% if p.code %} <a href="{{ p.code }}">Data and scripts</a>{% endif %} <button type="button" class="bib">Copy BibTeX</button></p>
+    <pre class="bibtex" hidden>@article{{ "{" }}{{ p.bibkey }},
+  title   = {{ "{" }}{{ p.title | strip_html }}},
+  author  = {{ "{" }}{{ p.authors | replace: "; ", " and " }}},
+  journal = {{ "{" }}{{ p.venue }}},
+  volume  = {{ "{" }}{{ p.volume }}},{% if p.issue %}
+  number  = {{ "{" }}{{ p.issue }}},{% endif %}
+  pages   = {{ "{" }}{{ p.pages | replace: "–", "--" }}},
+  year    = {{ "{" }}{{ p.year }}},
+  doi     = {{ "{" }}{{ p.doi }}}
+}</pre>
+  </div>
+</article>

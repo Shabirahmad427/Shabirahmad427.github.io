@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign ptitle = page.title | strip_html %}{% assign pdesc = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | escape %}
+<title>{% if page.url == "/" %}Shabir Ahmad, enzyme simulation{% else %}{{ ptitle }} - {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ pdesc }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ ptitle | escape }}">
+<meta property="og:description" content="{{ pdesc }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ site.url }}/images/portrait.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shabir Ahmad","jobTitle":"PhD researcher","url":"{{ site.url }}/","image":"{{ site.url }}/images/portrait.jpg","affiliation":{"@type":"CollegeOrUniversity","name":"University of Campinas (UNICAMP)"},"sameAs":["{{ site.author.orcid }}","{{ site.author.googlescholar }}","https://github.com/{{ site.author.github }}","https://www.linkedin.com/in/{{ site.author.linkedin }}"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top band">
+  <a class="brand" href="/">Shabir Ahmad</a>
+  <nav aria-label="Main">{% for l in site.data.navigation.main %}<a href="{{ l.url }}"{% if page.url == l.url %} aria-current="page"{% endif %}>{{ l.title }}</a>{% endfor %}</nav>
+  <button id="theme" type="button" aria-label="Switch between light and dark theme"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+</header>
+<main id="main">{{ content }}</main>
+<footer class="foot band">
+  <p><strong>Shabir Ahmad</strong><br>Institute of Chemistry, University of Campinas, Brazil</p>
+  <p class="links">{% include profiles.html %}</p>
+  <p class="small">Updated {{ site.time | date: "%-d %B %Y" }}. Built with Jekyll.</p>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>
