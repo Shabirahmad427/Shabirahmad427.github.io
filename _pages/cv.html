@@ -31,7 +31,7 @@ redirect_from:
 </div></section>
 
 <section class="topic"><h2>Publications</h2><ol class="refs">
-{% assign pubs = site.publications | sort: "date" | reverse %}{% for p in pubs %}<li>{{ p.authors | replace: "; ", ", " | replace: "Ahmad, S.", "<strong>Ahmad, S.</strong>" }} ({{ p.year }}). <a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>. <i>{{ p.venue }}</i> {{ p.volume }}{% if p.issue %}({{ p.issue }}){% endif %}, {{ p.pages }}.</li>{% endfor %}
+{% assign pubs = site.publications | sort: "date" | reverse %}{% for p in pubs %}<li>{% include authors.html list=p.authors %} ({{ p.year }}). <a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>. <i>{{ p.venue }}</i> {{ p.volume }}{% if p.issue %}({{ p.issue }}){% endif %}, {{ p.pages }}.</li>{% endfor %}
 </ol></section>
 
 <section class="topic"><h2>Software and data</h2><div>

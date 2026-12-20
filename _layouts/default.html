@@ -24,7 +24,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top band">
   <a class="brand" href="/">Shabir Ahmad</a>
-  <nav aria-label="Main">{% for l in site.data.navigation.main %}<a href="{{ l.url }}"{% if page.url == l.url %} aria-current="page"{% endif %}>{{ l.title }}</a>{% endfor %}</nav>
+  <nav aria-label="Main">{% for l in site.data.navigation.main %}<a href="{{ l.url }}"{% capture sec %}/{{ page.collection }}/{% endcapture %}{% if page.url == l.url %} aria-current="page"{% elsif sec == l.url %} aria-current="true"{% endif %}>{{ l.title }}</a>{% endfor %}</nav>
   <button id="theme" type="button" aria-label="Switch between light and dark theme"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
 </header>
 <main id="main">{{ content }}</main>

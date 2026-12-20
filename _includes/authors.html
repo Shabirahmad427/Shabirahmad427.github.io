@@ -1,0 +1,1 @@
+{% assign as = include.list | split: "; " %}{% for a in as %}<span class="nb">{% if a == "Ahmad, S." %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %},{% endunless %}</span> {% endfor %}

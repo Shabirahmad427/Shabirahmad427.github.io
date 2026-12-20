@@ -18,4 +18,4 @@ GitHub Pages rebuilds the site after every push to `main`.
 
 To preview locally (Ruby 3): `bundle install`, then `bundle exec jekyll serve`.
 
-The home page chart uses data from https://github.com/Shabirahmad427/HiCel6A (CC BY 4.0).
+The home page chart and the enzyme picture on the research page (made with PyMOL) use data from https://github.com/Shabirahmad427/HiCel6A (CC BY 4.0).

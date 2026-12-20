@@ -1,5 +1,5 @@
 ---
 layout: default
 ---
-<div class="band page"><h1>{{ page.title }}</h1>{% if page.collection == "talks" %}<p class="lede">{{ page.type }}, {{ page.date | date: "%Y" }}. {{ page.venue }}. {{ page.location }}</p>{% endif %}
+<div class="band page"><p class="back"><a href="/talks/">All talks and posters</a></p><h1>{{ page.title }}</h1><p class="lede">{{ page.type }}, {{ page.date | date: "%Y" }}. {{ page.venue }}. {{ page.location }}</p>
 <div class="prose">{{ content }}</div></div>
