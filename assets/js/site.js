@@ -13,6 +13,24 @@
     setTimeout(() => { b.textContent = 'Copy BibTeX'; }, 2000);
   };
 
+  // Enzyme figure: turns by itself unless the visitor prefers reduced motion.
+  const model = document.querySelector('[data-rotation]');
+  if (model) {
+    const btn = document.querySelector('.spin'), still = model.getAttribute('src'), moving = model.dataset.rotation;
+    let on = false;
+    const set = v => {
+      on = v;
+      btn.textContent = on ? 'Stop rotation' : 'Start rotation';
+      if (!on) { model.src = still; return; }
+      const next = new Image();
+      next.onload = () => { if (on) model.src = moving; };
+      next.src = moving;
+    };
+    btn.hidden = false;
+    btn.onclick = () => set(!on);
+    set(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+
   const bar = document.querySelector('.filters');
   if (bar) {
     bar.hidden = false;

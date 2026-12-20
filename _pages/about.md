@@ -31,7 +31,7 @@ redirect_from:
 <section class="band about">
   <img src="/images/portrait.jpg" width="640" height="640" alt="Shabir Ahmad outdoors, with trees and a river behind">
   <div>
-    <h2>Postdoctoral position sought from March 2027</h2>
+    <h2>Seeking a postdoctoral position</h2>
     <p>My doctoral research is supervised by Prof. Munir S. Skaf at the Center for Computing in Engineering and Sciences (CCES), with the thesis defence expected in February 2027. My principal research interests are enzyme simulation, biomass conversion and computational enzyme engineering.</p>
     <p>My academic background is in the biological sciences. I hold a BSc in Zoology from Abdul Wali Khan University Mardan, Pakistan, and an MSc in Cell and Molecular Biology from the Federal University of Rio Grande do Sul (UFRGS), Brazil, where I investigated drug targets and vaccine candidates against ticks and tick-borne pathogens under the supervision of Prof. Hugo Verli.</p>
     <p class="links">{% include profiles.html %}</p>
