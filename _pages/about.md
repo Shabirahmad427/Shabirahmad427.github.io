@@ -38,6 +38,6 @@ redirect_from:
   </div>
 </section>
 <section class="band tint">
-  <div class="split"><h2>Recent publications</h2><a href="/publications/">All publications</a></div>
-  {% assign pubs = site.publications | sort: "date" | reverse %}{% for p in pubs limit:3 %}{% include pub.html %}{% endfor %}
+  <div class="split"><h2>Publications</h2><a href="/publications/">Metrics and filters</a></div>
+  {% assign pubs = site.publications | sort: "date" | reverse %}{% for p in pubs %}{% include pub.html %}{% endfor %}
 </section>
